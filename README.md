@@ -19,7 +19,7 @@ Layanan subdomain gratis tanpa ribet Pull Request. Cukup isi form, jelaskan alas
    
 ---
 
-### 🚀 Cara Kerjanya Buat Lo (Admin)
+### 🚀 Cara Kerjanya Buat Lo ()
 
 1.  **Deploy Web Ini:** Lo jalanin `node server.js` di Termux atau Vercel. Orang bakal liat tampilan form yang keren itu.
 2.  **Cek Pengajuan:** Pas ada yang masuk, lo tinggal buka file `applications.json`. Isinya bakal kayak gini:
